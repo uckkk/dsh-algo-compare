@@ -15,3 +15,7 @@ dsh plugin add github:uckkk/dsh-algo-compare
 ```bash
 dsh plugin add github:uckkk/dsh-algo-compare
 ```
+
+## 使用
+
+安装后在会话中调用该插件注册的工具即可。
